@@ -1,0 +1,16 @@
+{
+  "name": "test-neurologico-vet",
+  "description": "Aplicación clínica para evaluación neurológica veterinaria y generación de reportes PDF.",
+  "private": true,
+  "type": "module",
+  "author": "Nicolás Iván Larenas Bustamante",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "generate:images": "node ./tools/image-gen/generate-images.js"
+  },
+  "devDependencies": {
+    "pdf-parse": "^1.1.1",
+    "playwright": "^1.59.1"
+  }
+}
